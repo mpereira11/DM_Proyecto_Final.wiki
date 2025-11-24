@@ -157,6 +157,8 @@ Tecnologías utilizadas:
 
 * Interfaz intuitiva, fluida y consistente con el diseño UX/UI.
 
+* Código limpio, comentado y sin errores.
+
 ## Modelo de Negocio
 * **Ingresos principales:** suscripciones premium para cursos exclusivos y contenido avanzado.
 
