@@ -159,3 +159,15 @@ Tecnologías utilizadas:
 * **Estrategia a futuro:** expandir cursos, integrar nuevas funciones de IA, ofrecer recomendaciones personalizadas avanzadas.
 
 ## Referencias y Recursos
+
+### Figma UI/UX
+
+**Color style**
+
+<img width="679" height="278" alt="image" src="https://github.com/user-attachments/assets/372df4e8-b25d-41fc-b238-c4fa2b67be55" />
+
+**Text Style**
+
+<img width="416" height="265" alt="image" src="https://github.com/user-attachments/assets/7e455308-d854-49a3-a654-50bcdde11100" />
+
+
