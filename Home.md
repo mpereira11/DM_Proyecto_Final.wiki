@@ -140,6 +140,12 @@ Tecnologías utilizadas:
 
 * Como **usuario**, quiero filtrar mis gastos e ingresos por periodos, para analizar mis hábitos financieros fácilmente.
 
+* Como **usuario**, quiero crear una cuenta para registrar mis finanzas personales.
+
+* Como **usuario**, quiero iniciar sesión para acceder a mis datos personales.
+
+* Como **usuario**, quiero visualizar mis finanzas en gráficos.
+
 ## Criterios de Éxito
 * La app permite registrar y visualizar gastos e ingresos fácilmente.
 
