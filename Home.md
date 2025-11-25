@@ -170,6 +170,9 @@ Tecnologías utilizadas:
 
 ### Figma UI/UX
 
+https://www.figma.com/design/9HncAV0tA2GL7CWHHhZ3V2/Martin-Pereira-s-team-library?node-id=3321-2&t=jQFs5N1wavSohyRH-1
+
+
 **Color style**
 
 <img width="679" height="278" alt="image" src="https://github.com/user-attachments/assets/372df4e8-b25d-41fc-b238-c4fa2b67be55" />
